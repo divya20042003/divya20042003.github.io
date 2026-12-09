@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Divya U – Java Backend Developer</title>
+<meta name="claude:search" content="Professional portfolio of Divya U, a Java backend developer in Chennai with 2+ years of experience. Clean corporate layout with summary, work experience timeline, skills, projects, education and contact. Similar to a developer resume website.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<style>
+:root{
+  --bg:#FFFFFF;--alt:#F4F7FA;--surface:#FFFFFF;--ink:#0F172A;--muted:#566377;--line:#E1E7EE;
+  --navy:#0B1F3A;--accent:#0E7C86;--accent-soft:#E2F3F4;--on-accent:#FFFFFF;--hero:#0B1F3A;--hero-ink:#FFFFFF;--hero-muted:#B7C4D6;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0A101C;--alt:#0F1829;--surface:#131E31;--ink:#E8EEF7;--muted:#9AA9BD;--line:#22304A;--accent:#4FD1C5;--accent-soft:#12303A;--on-accent:#06202A;--hero:#0F1829;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#0A101C;--alt:#0F1829;--surface:#131E31;--ink:#E8EEF7;--muted:#9AA9BD;--line:#22304A;--accent:#4FD1C5;--accent-soft:#12303A;--on-accent:#06202A;--hero:#0F1829;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.7 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3{margin:0;line-height:1.2;letter-spacing:-.01em}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{font-weight:800;font-size:18px;color:var(--ink);text-decoration:none}
+.logo span{color:var(--accent)}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+nav a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:500;padding:6px 12px;border-radius:6px}
+nav a:hover{color:var(--ink);background:var(--alt)}
+.hero{background:var(--hero);color:var(--hero-ink)}
+.hero .wrap{display:grid;grid-template-columns:1.3fr .9fr;gap:56px;align-items:center;padding-top:80px;padding-bottom:88px}
+.tag{display:inline-block;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:6px 14px;border-radius:999px;font-size:14px;font-weight:500;margin-bottom:22px}
+.hero h1{font-size:clamp(38px,6vw,60px);font-weight:800;letter-spacing:-.025em}
+.hero .role{font-size:clamp(19px,2.4vw,24px);font-weight:600;color:#6FD6CF;margin:10px 0 18px}
+.hero p{color:var(--hero-muted);max-width:34em;margin:0 0 30px;font-size:17px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 24px;border-radius:8px;font-weight:600;font-size:15px;text-decoration:none}
+.btn.p{background:#4FD1C5;color:#06202A}
+.btn.s{border:1.5px solid rgba(255,255,255,.35);color:#fff}
+.btn:hover{filter:brightness(1.08)}
+.card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:28px}
+.avatar{width:84px;height:84px;border-radius:50%;background:#4FD1C5;color:#06202A;display:grid;place-items:center;font-size:30px;font-weight:800;margin-bottom:20px}
+.card dl{margin:0;display:grid;gap:14px}
+.card dt{font-size:13px;color:var(--hero-muted)}
+.card dd{margin:0;font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
+.stats div{padding:28px 16px;text-align:center;border-right:1px solid var(--line)}
+.stats div:last-child{border-right:0}
+.stats b{display:block;font-size:30px;font-weight:800;color:var(--accent)}
+.stats span{color:var(--muted);font-size:14px}
+section{padding:80px 0}
+section.alt{background:var(--alt)}
+.head{margin-bottom:40px}
+.head h2{font-size:clamp(28px,4vw,36px);font-weight:800}
+.head p{color:var(--muted);margin:8px 0 0;max-width:36em}
+.head::after{content:"";display:block;width:48px;height:4px;border-radius:2px;background:var(--accent);margin-top:16px}
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:48px}
+.about p{margin:0 0 1em;max-width:36em}
+.focus{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px}
+.focus h3{font-size:17px;margin-bottom:12px}
+.focus ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.focus li{padding-left:26px;position:relative;font-size:15px}
+.focus li::before{content:"";position:absolute;left:0;top:7px;width:14px;height:8px;border-left:2.5px solid var(--accent);border-bottom:2.5px solid var(--accent);transform:rotate(-45deg) scale(.8)}
+.timeline{border-left:2px solid var(--line);padding-left:32px;margin-left:8px;position:relative}
+.timeline::before{content:"";position:absolute;left:-9px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px var(--accent-soft)}
+.role-top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}
+.role-top h3{font-size:22px}
+.date{background:var(--accent-soft);color:var(--accent);font-weight:600;font-size:14px;padding:4px 12px;border-radius:999px}
+.org{color:var(--muted);margin:4px 0 16px;font-weight:500}
+.timeline ul{margin:0;padding-left:20px;max-width:48em}
+.timeline li{margin:9px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px}
+.box h3{font-size:17px;margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:var(--alt);border:1px solid var(--line);padding:4px 12px;border-radius:6px;font-size:14px;font-weight:500}
+section.alt .chips span{background:var(--bg)}
+.chips span.b{color:var(--muted);font-weight:400}
+.legend{margin-top:20px;font-size:14px;color:var(--muted)}
+.proj h3{font-size:19px;margin-bottom:8px}
+.proj p{margin:0 0 16px;color:var(--muted);font-size:15px}
+.proj .chips span{font-size:12.5px;padding:2px 10px;background:var(--accent-soft);border-color:transparent;color:var(--accent)}
+.edu{display:flex;gap:20px;align-items:flex-start}
+.edu .ic{flex:none;width:52px;height:52px;border-radius:12px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:800;font-size:20px}
+.edu h3{font-size:20px}
+.edu p{margin:4px 0 0;color:var(--muted)}
+.cta{background:var(--hero);color:var(--hero-ink);text-align:center}
+.cta h2{font-size:clamp(28px,4vw,40px);font-weight:800}
+.cta p{color:var(--hero-muted);margin:12px auto 28px;max-width:30em}
+.cta .links{margin-top:28px;display:flex;gap:28px;justify-content:center;flex-wrap:wrap;font-weight:500}
+.cta .links a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.35)}
+footer{padding:24px 0;text-align:center;color:var(--muted);font-size:14px}
+@media (max-width:800px){.hero .wrap,.about{grid-template-columns:1fr;gap:36px}.hero .wrap{padding-top:48px;padding-bottom:56px}.stats{grid-template-columns:1fr 1fr}.stats div:nth-child(2){border-right:0}.stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}section{padding:56px 0}nav{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+  <a class="logo" href="#top">Divya<span>.</span>U</a>
+  <nav aria-label="Sections"><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+  <div>
+    <span class="tag">Open to new opportunities</span>
+    <h1>Divya U</h1>
+    <div class="role">Java Backend Developer</div>
+    <p>I build secure, well-tested REST APIs with Java, Spring Boot and PostgreSQL, and support them in production. Over 2 years of experience delivering CRM and lead-management systems.</p>
+    <div class="btns"><a class="btn p" href="#projects">View projects</a><a class="btn s" href="#contact">Get in touch</a></div>
+  </div>
+  <aside class="card" aria-label="Quick facts">
+    <div class="avatar" aria-hidden="true">DU</div>
+    <dl>
+      <div><dt>Current role</dt><dd>Software Engineer, Pranion Technology Ventures</dd></div>
+      <div><dt>Location</dt><dd>Chennai, India</dd></div>
+      <div><dt>Core stack</dt><dd>Java · Spring Boot · PostgreSQL</dd></div>
+    </dl>
+  </aside>
+</div></div>
+
+<div class="wrap stats">
+  <div><b>2+</b><span>Years of experience</span></div>
+  <div><b>6</b><span>Projects delivered</span></div>
+  <div><b>REST</b><span>API design and integration</span></div>
+  <div><b>SQL</b><span>Query optimization</span></div>
+</div>
+
+<section id="about"><div class="wrap">
+  <div class="head"><h2>About me</h2></div>
+  <div class="about">
+    <div>
+      <p>I'm a Java backend developer who designs and builds RESTful APIs with Spring Boot and Spring MVC, backed by PostgreSQL and optimized SQL queries.</p>
+      <p>I'm comfortable across the full software development lifecycle in Agile teams: requirement analysis, development, testing, debugging and deployment. I also handle production support, resolving live issues and verifying data with SQL.</p>
+      <p>I learn new tools quickly and work well with developers, testers and business teams.</p>
+    </div>
+    <div class="focus">
+      <h3>What I do best</h3>
+      <ul>
+        <li>REST API design with Spring Boot</li>
+        <li>PostgreSQL integration and SQL tuning</li>
+        <li>Business logic and third-party integrations</li>
+        <li>Production support and bug fixing</li>
+        <li>Automated reporting with Python and cron</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="experience" class="alt"><div class="wrap">
+  <div class="head"><h2>Work experience</h2></div>
+  <div class="timeline">
+    <div class="role-top"><h3>Software Engineer</h3><span class="date">Jul 2024 – Present</span></div>
+    <p class="org">Pranion Technology Ventures Private Limited, Chennai</p>
+    <ul>
+      <li>Design, develop and maintain RESTful APIs using Java, Spring Boot and Spring MVC.</li>
+      <li>Integrate backend services with PostgreSQL and write optimized SQL queries.</li>
+      <li>Build backend modules, implement business logic and deliver API integrations.</li>
+      <li>Create Pentaho Data Integration transformations (.ktr) and jobs (.kjb).</li>
+      <li>Developed Python scripts, scheduled with cron, that generate daily call reports of successfully contacted customers and publish them to a client-facing panel.</li>
+      <li>Provide production support: fix bugs, resolve live issues and verify data with SQL.</li>
+      <li>Take part in requirement analysis, development, testing, debugging and deployment.</li>
+      <li>Collaborate in Agile teams using Git; test and debug APIs with Postman.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <div class="head"><h2>Technical skills</h2></div>
+  <div class="grid">
+    <div class="box"><h3>Languages</h3><div class="chips"><span>Java</span><span>JavaScript</span><span class="b">Python (basic)</span></div></div>
+    <div class="box"><h3>Backend</h3><div class="chips"><span>Spring Boot</span><span>Spring MVC</span><span>RESTful APIs</span><span class="b">Laravel (basic)</span></div></div>
+    <div class="box"><h3>Frontend</h3><div class="chips"><span>HTML</span><span>CSS</span><span>Bootstrap</span><span>Thymeleaf</span></div></div>
+    <div class="box"><h3>Databases</h3><div class="chips"><span>PostgreSQL</span><span>SQL</span></div></div>
+    <div class="box"><h3>ETL and reporting</h3><div class="chips"><span>Python scripting</span><span>Cron</span><span class="b">Pentaho Data Integration (basic)</span></div></div>
+    <div class="box"><h3>Tools and methods</h3><div class="chips"><span>Git</span><span>Maven</span><span>Postman</span><span>IntelliJ IDEA</span><span>STS</span><span>Agile</span><span>SDLC</span></div></div>
+  </div>
+  <p class="legend">Lighter text marks skills I use at a basic level.</p>
+</div></section>
+
+<section id="projects" class="alt"><div class="wrap">
+  <div class="head"><h2>Projects</h2></div>
+  <div class="grid">
+    <article class="box proj"><h3>Lead CRM</h3><p>Converted Thymeleaf modules (offline and partial calling registration, CRM profile search by email, phone and profile ID) into REST APIs, and built a new role-based QRC panel from scratch.</p><div class="chips"><span>Java</span><span>Spring Boot</span><span>REST API</span></div></article>
+    <article class="box proj"><h3>CRM V1 – Calling Panels</h3><p>Built calling panels covering offline calling, relationship calling and partial registration calling.</p><div class="chips"><span>Spring Boot</span><span>Thymeleaf</span></div></article>
+    <article class="box proj"><h3>CRM V2</h3><p>Developed REST APIs for lead disposition.</p><div class="chips"><span>Java</span><span>Spring Boot</span><span>REST API</span></div></article>
+    <article class="box proj"><h3>MLMS V1 and V2</h3><p>V1: implemented the lead insertion module. V2: developed REST APIs for lead disposition.</p><div class="chips"><span>Spring Boot</span><span>Thymeleaf</span><span>REST API</span></div></article>
+    <article class="box proj"><h3>Kalyan Matrimony Website</h3><p>Implemented features for a matrimony website using Java, Spring Boot and REST APIs.</p><div class="chips"><span>Java</span><span>Spring Boot</span><span>REST API</span></div></article>
+    <article class="box proj"><h3>E-Commerce Website</h3><p>Training project (Jul 2024) with product listing, user registration and login, cart and checkout, plus APIs for product search, order placement and payment tracking.</p><div class="chips"><span>Spring Boot</span><span>Thymeleaf</span><span>PostgreSQL</span></div></article>
+  </div>
+</div></section>
+
+<section id="education"><div class="wrap">
+  <div class="head"><h2>Education</h2></div>
+  <div class="box edu">
+    <div class="ic" aria-hidden="true">B</div>
+    <div><h3>B.Sc. in Computer Science</h3><p>Ayya Nadar Janaki Ammal College, Sivakasi · Affiliated to Madurai Kamaraj University, Madurai · 2024</p></div>
+  </div>
+</div></section>
+
+<section id="contact" class="cta"><div class="wrap">
+  <h2>Let's work together</h2>
+  <p>I'm available for backend development roles and projects. Send me a message and I'll reply soon.</p>
+  <div class="btns" style="justify-content:center"><a class="btn p" href="mailto:divyasaraswathi2004@gmail.com">Email me</a></div>
+  <div class="links"><a href="mailto:divyasaraswathi2004@gmail.com">divyasaraswathi2004@gmail.com</a><a href="tel:+918610559813">+91 86105 59813</a></div>
+</div></section>
+</main>
+<footer>© 2026 Divya U. All rights reserved.</footer>
+</body>
+</html>
